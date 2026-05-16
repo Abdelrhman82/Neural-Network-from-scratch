@@ -78,4 +78,10 @@ The network is trained on an image classification task (MNIST-style dataset), sh
 - Predictions made using `argmax` on output probabilities
 - Model tested on unseen data
 - Visualization of predictions supported
+---
 
+## 💡 Why This Project?
+
+Understanding how neural networks work internally is crucial for any Machine Learning Engineer. This project focuses on the mathematical foundations and core mechanics behind modern deep learning systems.
+
+---
